@@ -1,2 +1,2 @@
 # Grandmaster-chess-
-Its grandmaster chess for you to say 
+This is grandmaster chess
